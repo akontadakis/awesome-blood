@@ -2847,5 +2847,12 @@
   "url": "https://github.com/ogentoai/bloodseo",
   "cat": "web",
   "desc": "OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP, with data from the paid treg.to API."
+ },
+ {
+  "name": "bloodbank.sh",
+  "url": "https://github.com/wes/bloodbank",
+  "cat": "directories",
+  "desc": "Package index that crawls public package.blood manifests on GitHub and shows capability badges, generated API docs and ecosystem stats. Written in Blood.",
+  "demo": "https://bloodbank.sh"
  }
 ]
