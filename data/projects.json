@@ -2854,5 +2854,12 @@
   "cat": "directories",
   "desc": "Package index that crawls public package.blood manifests on GitHub and shows capability badges, generated API docs and ecosystem stats. Written in Blood.",
   "demo": "https://bloodbank.sh"
+ },
+ {
+  "name": "Plasma for Docker",
+  "url": "https://github.com/omnilertlab/plasma",
+  "cat": "terminal",
+  "desc": "Terminal dashboard for Docker, Podman, Colima and OrbStack with live memory and disk use per container, space reclaim with a preview and an MCP server.",
+  "demo": "https://omnilertlab.github.io/plasma/"
  }
 ]
