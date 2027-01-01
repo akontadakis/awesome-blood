@@ -2867,5 +2867,12 @@
   "url": "https://github.com/rishabhx29/serumui",
   "cat": "desktop",
   "desc": "Copy-paste UI component library for Blood with 151 components on pkg/ui and ui.kit, six palettes and an interactive web showcase."
+ },
+ {
+  "name": "simpulse",
+  "url": "https://github.com/gernot-ohner/simpulse",
+  "cat": "science",
+  "demo": "https://simpulse.ohner.dev",
+  "desc": "Discrete-event simulation library with the resource types, events and interrupts of SimPy, plus random-number streams, replications and confidence intervals."
  }
 ]
