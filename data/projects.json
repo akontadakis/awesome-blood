@@ -2828,5 +2828,12 @@
   "cat": "desktop",
   "video_url": "https://github.com/kriai/drip/blob/main/docs/drip-demo.mp4",
   "desc": "Push-to-talk dictation for macOS that types what you say at the cursor, with speech recognition on the Mac itself."
+ },
+ {
+  "name": "Eyedrops",
+  "url": "https://github.com/akontadakis/eyedrops",
+  "cat": "graphics",
+  "video_url": "https://github.com/akontadakis/eyedrops/blob/main/docs/media/demo.mp4",
+  "desc": "Claude Code skill with 27 looks for films made in Anomaly's Bloodshot film studio, such as soft shadows, night fog, water and squash and stretch, written in Blood."
  }
 ]
