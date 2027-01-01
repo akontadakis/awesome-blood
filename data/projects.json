@@ -2861,5 +2861,11 @@
   "cat": "terminal",
   "desc": "Terminal dashboard for Docker, Podman, Colima and OrbStack with live memory and disk use per container, space reclaim with a preview and an MCP server.",
   "demo": "https://omnilertlab.github.io/plasma/"
+ },
+ {
+  "name": "SerumUI",
+  "url": "https://github.com/rishabhx29/serumui",
+  "cat": "desktop",
+  "desc": "Copy-paste UI component library for Blood with 151 components on pkg/ui and ui.kit, six palettes and an interactive web showcase."
  }
 ]
