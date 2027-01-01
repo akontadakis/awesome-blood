@@ -2874,5 +2874,11 @@
   "cat": "science",
   "demo": "https://simpulse.ohner.dev",
   "desc": "Discrete-event simulation library with the resource types, events and interrupts of SimPy, plus random-number streams, replications and confidence intervals."
+ },
+ {
+  "name": "Vasweft",
+  "url": "https://github.com/nshkrdotcom/vasweft",
+  "cat": "networking",
+  "desc": "Experimental native Blood building blocks for distributed runtimes, with bounded framing, Erlang distribution interoperability, and simulated networking tests."
  }
 ]
