@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 448 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 450 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -359,12 +359,14 @@ _Web frameworks, servers, runtimes and browser apps._
 - [actions-view](https://github.com/abhishekpcnair/actions-view) - Shows in the browser which GitHub Actions jobs and steps would run for an event, and the reason for each one. ([demo](https://abhishekpcnair.github.io/actions-view/))
 - [Artery](https://github.com/DavideCarvalho/artery) - Batteries-included application framework with controllers, ORM, HTTP server, auth, sessions, caching, workflows and observability modules. ([demo](https://davidecarvalho.github.io/artery/))
 - [BLADE](https://github.com/ryuzcorp/blade) - Proof-of-concept Durable Objects runtime that runs JavaScript and TypeScript apps with KV, queues and cron.
+- [Blood SEO](https://github.com/ogentoai/bloodseo) - OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP, with data from the paid treg.to API.
 - [blood-datastar](https://github.com/logres-io/blood-datastar) - Experimental, unofficial Datastar server SDK that updates pages with HTML and signals over Blood's http package.
 - [blood-inertia](https://github.com/logres-io/blood-inertia) - Inertia adapter built on Blood's own http package (experimental, unofficial).
 - [blood-oath (baronunread)](https://github.com/baronunread/blood-oath) - Accounts and sign-in for Blood apps.
 - [blood-react-compiler](https://github.com/saadel/blood-react-compiler) - Auto-memoizing TSX/JSX React compiler, native and WebAssembly. ([demo](https://saadel.dev/brc/))
 - [blood-web](https://github.com/adonm/blood-web) - Modular web engine workspace covering HTML, CSS, layout, paint, JavaScript, storage and a headless browser in pure Blood.
 - [Bloodboard](https://github.com/dennist12/bloodboard) - Small kanban board with server-rendered HTML and SQLite.
+- [Bloodstat](https://github.com/ogentoai/bloodstat) - Product analytics server for PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking.
 - [BSignalR](https://github.com/six-tech/BSignalR) - Port of dXn.SignalR with the SignalR protocol, server, HTTP host, client and codegen. ([demo](https://six-tech.github.io/BSignalR/))
 - [compose-view](https://github.com/abhishekpcnair/compose-view) - Draws a docker-compose.yml as a wiring diagram in the browser and marks port clashes, missing names and exposed databases. ([demo](https://abhishekpcnair.github.io/compose-view/))
 - [dreyri](https://github.com/aoprisan/dreyri) - Experimental server-run live web apps for Blood, written in the style of Elm.

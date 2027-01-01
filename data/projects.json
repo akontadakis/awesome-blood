@@ -2835,5 +2835,17 @@
   "url": "https://github.com/lazy9sascha/contract-as-a-code",
   "cat": "devtools",
   "desc": "Locks the contracts in Blood code after the owner accepts them, and blocks a change to a clause, a type or a helper that a contract uses. Written in Rust."
+ },
+ {
+  "name": "Bloodstat",
+  "url": "https://github.com/ogentoai/bloodstat",
+  "cat": "web",
+  "desc": "Product analytics server for PostHog's own SDKs, with funnels, session replays, feature flags, surveys and error tracking."
+ },
+ {
+  "name": "Blood SEO",
+  "url": "https://github.com/ogentoai/bloodseo",
+  "cat": "web",
+  "desc": "OpenSEO rebuilt: keyword research, rank tracking, backlinks, site audits and AI visibility, in the browser and over MCP, with data from the paid treg.to API."
  }
 ]
